@@ -1,0 +1,41 @@
+{
+  "name": "pi-hud",
+  "version": "1.0.0",
+  "description": "Heads-Up Display extension for pi-coding-agent showing real-time session information",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "hud",
+    "statusline"
+  ],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md",
+    "!dist/**/*.test.js",
+    "!dist/**/*.test.d.ts",
+    "!dist/**/*.test.d.ts.map",
+    "!dist/test"
+  ],
+  "pi": {
+    "extensions": ["./dist"]
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "test": "npm run build && node --test dist/**/*.test.js",
+    "test:only": "node --test dist/**/*.test.js"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "^0.62.0",
+    "@mariozechner/pi-tui": "^0.62.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

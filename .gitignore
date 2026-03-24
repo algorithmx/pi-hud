@@ -1,0 +1,9 @@
+.kilocode/
+.claude/
+.vscode/
+.idea/
+
+
+node_modules/
+dist/
+.env
